@@ -73,7 +73,6 @@ Start a new session after updating. Codex asks for approval again when hook defi
 - [Operator docs](plugins/aios-core/docs/AGENTS.md) ship inside the core plugin's `docs/` folder.
 - [Glossary](plugins/aios-core/docs/glossary.md) defines aiOS terms.
 - [Onboarding](plugins/aios-core/docs/onboarding.md) covers setup, hook approval, verification, and updates.
-- [Design records](design/AGENTS.md) hold product decisions, research, proposals, and specs.
 - [Product contract](AGENTS.md) tells agents how to develop this repo.
 
 ## License

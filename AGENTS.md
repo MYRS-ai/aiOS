@@ -1,12 +1,12 @@
 ---
 type: AGENTS.md
 created: 2026-10-04T13:19-07:00
-updated: 2026-10-12T14:41-07:00
+updated: 2026-12-30T23:06-08:00
 ---
 
 # aiOS product
 
-The aiOS product: plugins, operator docs, design records, and tests, developed for any operator. The setup skill includes a complete fictional example.
+The aiOS product includes plugins, operator docs, and tests for any operator. The setup skill includes a complete fictional example.
 
 ## Instructions
 
@@ -34,14 +34,13 @@ Before introducing or changing a concept, follow [Maintaining vocabulary](plugin
 
 - Update [CHANGELOG.md](CHANGELOG.md) for substantial batches of related changes. Summarize outcomes and upgrade actions under `Unreleased`.
 - Create a new version for a substantial batch. Move its entries into a dated section and match both core plugin manifests. Format release dates like `October 12th, 2026`.
-- Run the required tests and refresh the context visualization before committing the release.
+- Run the required tests before committing the release.
 
 ## Contents
 
 | Path | What it holds | Read when |
 |---|---|---|
 | [.aiOS/](.aiOS/AGENTS.md) | Checks scoped to this product repo | Changing how this repo checks itself |
-| [design/](design/AGENTS.md) | Research, proposals, specs, and product decisions | Developing the product design |
 | [plugins/](plugins/AGENTS.md) | Core plugin and draft extension plugins | Changing shipped behavior or operator docs |
 | [tests/](tests/AGENTS.md) | Automated setup and hook tests | Verifying changes to the core plugin |
 | [.agents/plugins/marketplace.json](.agents/plugins/marketplace.json) | Codex marketplace | Changing the Codex plugin catalog |

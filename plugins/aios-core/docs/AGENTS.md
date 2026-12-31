@@ -1,7 +1,7 @@
 ---
 type: AGENTS.md
 created: 2026-10-03T13:21-07:00
-updated: 2026-10-11T10:37-07:00
+updated: 2026-12-30T23:06-08:00
 ---
 
 # aiOS operator docs
@@ -15,7 +15,6 @@ These docs explain aiOS terms, file conventions, checks, and setup. They ship in
 - Keep one doc per topic. Link to existing docs instead of repeating their content.
 - Use plugin-relative paths for scripts and `.aiOS/` for settings and logs.
 - Keep Markdown links within `docs/` so they work in both the plugin and the docs copy.
-- An installed plugin cannot reach the product repo's design records.
 - Describe current behavior and mark planned behavior clearly.
 - Follow the [document structure guidance](types/doc.md#structure) for readable paragraphs, lists, and headings.
 
